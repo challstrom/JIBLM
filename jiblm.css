@@ -1,0 +1,41 @@
+.table {
+  font-family: $font-family-serif;
+}
+
+a{
+  color: $link-color;
+  text-decoration: none;
+  
+  &:hover{
+    color: $hover-color;
+    border-bottom: 1px solid $hover-color;
+  }
+  
+}
+
+
+.maintitle {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: bold;
+  padding-top: 0em;
+  padding-bottom: 0.5em;
+  font-variant: small-caps;
+  color: #0D530E;
+}
+
+.mainpage {
+  width: 80%;
+}
+
+.center {
+  text-align: center;
+}
+
+.table {
+  font-size: 1.0em;
+}
+
+h1, h2, h3 {
+  color: #306D29;
+}
