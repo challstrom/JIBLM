@@ -5,8 +5,6 @@ toc: false
 
 ::: {.maintitle}
 Journal of Inquiry-Based Learning in Mathematics
-
-TEsting
 :::
 
 
